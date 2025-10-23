@@ -1,0 +1,26 @@
+# Unity caches（不要进Git）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Packages cache
+Packages/PackageCache/
+
+# Xcode / iOS 大文件
+IOSApps/Libraries/
+*.a
+
+# IDE / OS
+.vs/
+.vscode/
+*.sln
+*.csproj
+*.user
+*.userprefs
+.DS_Store
+*.stacktrace
